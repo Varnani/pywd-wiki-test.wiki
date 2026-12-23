@@ -49,7 +49,6 @@ These are active in a new project unless you change them:
 | Gravity Brightening 0.32 | Lucy (1967) |
 | Albedo 0.5 | Rucinski (1969) |
 | Derivative Type "Symmetrical" | Wilson & Biermann (1976) |
-| Marquardt λ of 1.0E-5 | Levenberg (1944); Marquardt (1963) |
 
 ## 2. Cite if you used it
 
@@ -113,7 +112,6 @@ With "VFA" ticked (the default), no additional paper is needed: section 1 alread
 |---|---|---|
 | Band # above 0, with Designated Extinction | **Cardelli, Clayton & Mathis (1989)** | §12.3 |
 | Derivative Type: Symmetrical | Wilson & Biermann (1976) | §12.3 |
-| Marquardt λ above 0 | Levenberg (1944); Marquardt (1963) | §13.2 |
 | Vector Length Reduction below 1 | Wilson (2006) | §13.3 |
 | Alternating between subsets of parameters in successive runs (Method of Multiple Subsets) | Wilson & Biermann (1976) | §13.1 |
 
@@ -227,9 +225,7 @@ The text in the paper could then read:
 - Klinglesmith, D. A., & Sobieski, S. 1970, AJ, 75, 175
 - Koch, D. G., et al. 2010, ApJ, 713, L79
 - Kurucz, R. L. 1993, in Light Curve Modeling of Eclipsing Binary Stars, ed. E. F. Milone (New York: Springer), 93
-- Levenberg, K. 1944, Quart. J. Appl. Math., 2, 164
 - Lucy, L. B. 1967, Z. Astrophys., 65, 89
-- Marquardt, D. W. 1963, J. Soc. Indust. Appl. Math., 11, 431
 - Milone, E. F., & Young, A. T. 2005, PASP, 117, 485
 - Milone, E. F., & Young, A. T. 2008, JAAVSO, 36, 110
 - Pollacco, D. L., et al. 2006, PASP, 118, 1407
