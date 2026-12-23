@@ -18,7 +18,7 @@ The "WD manual" column gives the section of *Computing Binary Star Observables* 
   - [LC2015](#lc2015)
   - [DC2015](#dc2015)
   - [Tools > Temperature Estimation](#tools--temperature-estimation)
-- [3. Photometric bands](#3-photometric-bands)
+- [3. Bandpass references](#3-bandpass-references)
 - [4. Flux calibrations (CALIB)](#4-flux-calibrations-calib)
 - [5. Example](#5-example)
 - [6. References](#6-references)
@@ -79,7 +79,6 @@ These are active in a new project unless you change them:
 
 | Setting | Cite | WD manual |
 |---|---|---|
-| Band ID | The response-curve paper in section 3 | §15.1 |
 | CALIB | The paper your calibration value came from (section 4) | Table 3 |
 | AEXTINC | The source of your extinction value | – |
 
@@ -117,9 +116,11 @@ Cite the calibration whose temperature you adopted:
 
 PyWD2015 evaluates these as polynomials, so also mention that the temperature was calculated with PyWD2015.
 
-## 3. Photometric bands
+## 3. Bandpass references
 
-| Band in PyWD2015 | ID | Cite |
+This table is for looking up where the response curve of each band comes from (WD manual, §15.1).
+
+| Band in PyWD2015 | ID | Reference |
 |---|---|---|
 | Stromgren | 1–4 | Crawford & Barnes (1970) |
 | Johnson U | 5 | Buser (1978) |
