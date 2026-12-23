@@ -12,7 +12,6 @@ The "WD manual" column gives the section of *Computing Binary Star Observables* 
   - [Easy to miss: the default settings](#easy-to-miss-the-default-settings)
 - [2. Cite if you used it](#2-cite-if-you-used-it)
   - [Input > Main](#input--main)
-  - [Input > System](#input--system)
   - [Input > Surface](#input--surface)
   - [Light / Velocity Curves window](#light--velocity-curves-window)
   - [Spots window](#spots-window)
@@ -48,7 +47,6 @@ These are active in a new project unless you change them:
 | Limb darkening computed by WD ("Set Fixed" unticked) | Van Hamme (1993) |
 | Gravity Brightening 0.32 | Lucy (1967) |
 | Albedo 0.5 | Rucinski (1969) |
-| Derivative Type "Symmetrical" | Wilson & Biermann (1976) |
 
 ## 2. Cite if you used it
 
@@ -63,12 +61,6 @@ These are active in a new project unless you change them:
 | Use CGS, with the distance fixed at a known value | Wilson et al. (2009) | §17.1 |
 | RV Correction, Star 1 or Star 2 | Wilson & Sofia (1976) | – |
 
-### Input > System
-
-| Setting | Cite | WD manual |
-|---|---|---|
-| T0, P or dP/dt adjusted from light and velocity curves | Wilson (2005) | §10.5 |
-
 ### Input > Surface
 
 | Setting | Cite | WD manual |
@@ -82,7 +74,6 @@ These are active in a new project unless you change them:
 | "Set Fixed" unticked | Van Hamme (1993) | §10.4 |
 | "Set Fixed" ticked | The table your X and Y values came from | – |
 | XBOL and YBOL, with detailed reflection | The table your values came from | §10.1 |
-| Decouple L2 from T1 and T2 | Van Hamme & Wilson (1986) | §12.1 |
 
 ### Light / Velocity Curves window
 
@@ -111,8 +102,6 @@ With "VFA" ticked (the default), no additional paper is needed: section 1 alread
 | Setting | Cite | WD manual |
 |---|---|---|
 | Band # above 0, with Designated Extinction | **Cardelli, Clayton & Mathis (1989)** | §12.3 |
-| Derivative Type: Symmetrical | Wilson & Biermann (1976) | §12.3 |
-| Vector Length Reduction below 1 | Wilson (2006) | §13.3 |
 | Alternating between subsets of parameters in successive runs (Method of Multiple Subsets) | Wilson & Biermann (1976) | §13.1 |
 
 **About extinction.** When Band # is above 0, DC ignores the AEXTINC values of your curves. It takes the Designated Extinction for that band and scales it to your other bands with the Cardelli et al. relations, using R_V = 3.1. State that R_V value in your paper. When Band # is 0, no scaling takes place, so cite the source of your AEXTINC values instead of Cardelli et al.
@@ -237,15 +226,12 @@ The text in the paper could then read:
 - Tokunaga, A. T. 2000, in Allen's Astrophysical Quantities, 4th ed., ed. A. N. Cox (New York: Springer), 143
 - Van Cleve, J. 2005, Kepler Instrument Handbook
 - Van Hamme, W. 1993, AJ, 106, 2096
-- Van Hamme, W., & Wilson, R. E. 1986, AJ, 92, 1168
 - Van Hamme, W., & Wilson, R. E. 2003, in ASP Conf. Ser. 298, GAIA Spectroscopy, Science and Technology, ed. U. Munari (San Francisco: ASP), 323
 - Van Hamme, W., & Wilson, R. E. 2007, ApJ, 661, 1129
 - von Zeipel, H. 1924, MNRAS, 84, 665, 684, 702
 - Walker, G., et al. 2003, PASP, 115, 1023
 - Wilson, R. E. 1979, ApJ, 234, 1054
 - Wilson, R. E. 1990, ApJ, 356, 613
-- Wilson, R. E. 2005, Ap&SS, 296, 197
-- Wilson, R. E. 2006, in ASP Conf. Ser. 349, Astrophysics of Variable Stars, ed. C. Sterken & C. Aerts (San Francisco: ASP), 71
 - Wilson, R. E. 2007, in ASP Conf. Ser. 362, The Seventh Pacific Rim Conference on Stellar Astrophysics, ed. Y. W. Kang et al. (San Francisco: ASP), 3
 - Wilson, R. E. 2008, ApJ, 672, 575
 - Wilson, R. E. 2012, AJ, 144, 73
